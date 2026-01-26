@@ -1,0 +1,23 @@
+###Create
+POST http://localhost:3000/users
+Content-Type: application/json
+
+{
+    "name": "John Doe",
+    "email": "john@example.com",
+    "age": 25
+}
+### GET all users
+GET http://localhost:3000/users
+
+### UPDATE a user (replace ID with actual user ID)
+PUT http://localhost:3000/users/REPLACE_WITH_ACTUAL_ID
+Content-Type: application/json
+
+{
+    "name": "John Smith",
+    "age": 26
+}
+
+### DELETE a user (replace ID with actual user ID)
+DELETE http://localhost:3000/users/REPLACE_WITH_ACTUAL_ID
